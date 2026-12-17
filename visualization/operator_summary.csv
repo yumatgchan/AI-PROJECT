@@ -1,0 +1,9 @@
+Family,Operator,Runs,Best Fitness (mean),Selected Features (mean),Reduction (%) (mean),DT Test Acc (%) (mean),DT Test Recall (%) (mean),Best Fitness (std),Selected Features (std),Reduction (%) (std),DT Test Acc (%) (std),DT Test Recall (%) (std),Is baseline
+Selection,Roulette,10,0.9577,12.9,57.0,92.807,86.1905,0.0035,1.2867,4.2889,1.1549,2.7031,False
+Selection,Tournament,10,0.96,13.3,55.6667,92.4561,87.619,0.004,0.9487,3.1623,1.3839,2.459,True
+Selection,Rank,10,0.9628,12.8,57.3333,91.6667,85.9524,0.0032,1.8738,6.246,0.8525,2.8505,False
+Crossover,One-Point,10,0.96,13.3,55.6667,92.4561,87.619,0.004,0.9487,3.1623,1.3839,2.459,True
+Crossover,Two-Point,10,0.9634,11.6,61.3333,91.4035,85.7143,0.0043,2.5033,8.3444,1.2267,2.7493,False
+Crossover,Uniform,10,0.9642,11.8,60.6667,91.8421,85.7143,0.0038,2.0976,6.9921,0.9293,1.944,False
+Mutation,Bit-Flip,10,0.96,13.3,55.6667,92.4561,87.619,0.004,0.9487,3.1623,1.3839,2.459,True
+Mutation,Random,10,0.9587,12.5,58.3333,92.4561,86.9048,0.0023,2.5927,8.6424,0.8474,2.0234,False

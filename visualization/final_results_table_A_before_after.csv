@@ -1,0 +1,3 @@
+Section,Model,Stage,Features,Accuracy (%),Precision (%),Recall (%),F1 (%),Reduction (%)
+A. Experiment 1 (seed 42) - test set,Decision Tree,Before GA,30,92.9825,90.4762,90.4762,90.4762,0.0
+A. Experiment 1 (seed 42) - test set,Decision Tree,After GA,12,91.2281,94.4444,80.9524,87.1795,60.0

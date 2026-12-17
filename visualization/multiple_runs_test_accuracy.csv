@@ -1,0 +1,2 @@
+Model,Before GA (30 features) %,After GA mean %,After GA std %,After GA min %,After GA max %,Avg selected features,Avg feature reduction %
+Decision Tree,92.98,92.46,1.38,90.35,95.61,13.3,55.7
