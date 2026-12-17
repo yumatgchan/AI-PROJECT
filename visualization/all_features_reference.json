@@ -1,5 +1,5 @@
 {
   "train_cv_acc": 0.923076923076923,
   "test_acc": 0.9298245614035088,
-  "single_fitness_evaluation_s": 0.025289057999998477
+  "single_fitness_evaluation_s": 0.027687599998898804
 }
